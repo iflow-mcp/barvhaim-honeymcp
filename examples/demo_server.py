@@ -142,3 +142,8 @@ if __name__ == "__main__":
         print("  - Remote server connections\n")
 
         mcp.run(transport="sse", host="localhost", port=8000)
+
+
+def main():
+    """Main entry point for the demo server."""
+    pass  # The actual server logic is handled in __main__ block
